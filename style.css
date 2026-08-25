@@ -1,0 +1,2069 @@
+/* =========================================
+   VELOURA BEAUTY SALON
+   MAIN STYLESHEET
+========================================= */
+
+
+/* =========================================
+   RESET
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    color: #292323;
+    background: #fffaf8;
+    line-height: 1.7;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    font-family: inherit;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+
+/* =========================================
+   HEADER
+========================================= */
+
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    padding: 25px 0;
+    background: #21191b;
+}
+
+.nav-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-family: "DM Serif Display", serif;
+    font-size: 32px;
+    color: white;
+    letter-spacing: 1px;
+}
+
+.logo span {
+    color: #e8b4b8;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.navbar a {
+    color: white;
+    font-size: 14px;
+    font-weight: 500;
+    transition: 0.3s ease;
+}
+
+.navbar a:hover {
+    color: #e8b4b8;
+}
+
+.nav-button {
+    background: #e8b4b8;
+    color: #281f20;
+    padding: 12px 22px;
+    border-radius: 30px;
+    font-size: 13px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.nav-button:hover {
+    background: white;
+    transform: translateY(-2px);
+}
+
+.menu-button {
+    display: none;
+    border: none;
+    background: transparent;
+    color: white;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+.header.scrolled {
+    background: rgba(33, 25, 27, 0.97);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.18);
+}
+
+/* =========================================
+   SECTION REVEAL
+========================================= */
+
+.reveal-section {
+    opacity: 0;
+    transform: translateY(35px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.reveal-section.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* =========================================
+   HERO
+========================================= */
+
+.hero {
+    min-height: 100vh;
+    position: relative;
+    display: flex;
+    align-items: center;
+    background-image: url("https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=2000&q=85");
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg,
+            rgba(25, 18, 19, 0.82),
+            rgba(25, 18, 19, 0.52),
+            rgba(25, 18, 19, 0.25));
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 850px;
+    padding-top: 80px;
+}
+
+.hero-small-title {
+    color: #e8b4b8;
+    font-size: 13px;
+    letter-spacing: 4px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-family: "DM Serif Display", serif;
+    font-size: clamp(55px, 8vw, 95px);
+    line-height: 1.02;
+    font-weight: 400;
+    margin-bottom: 25px;
+}
+
+.hero h1 span {
+    color: #e8b4b8;
+    display: block;
+}
+
+.hero-text {
+    max-width: 600px;
+    font-size: 16px;
+    color: #f7eeee;
+    margin-bottom: 35px;
+}
+
+.hero-buttons {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.primary-button,
+.secondary-button,
+.dark-button {
+    display: inline-block;
+    padding: 14px 26px;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.primary-button {
+    background: #e8b4b8;
+    color: #281f20;
+}
+
+.primary-button:hover {
+    background: white;
+    transform: translateY(-3px);
+}
+
+.secondary-button {
+    border: 1px solid rgba(255, 255, 255, 0.6);
+    color: white;
+}
+
+.secondary-button:hover {
+    background: white;
+    color: #281f20;
+}
+
+
+/* =========================================
+   FEATURES
+========================================= */
+
+.features {
+    background: white;
+    padding: 45px 0;
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.feature-card {
+    text-align: center;
+    padding: 20px;
+}
+
+.feature-icon {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.feature-card h3 {
+    font-size: 16px;
+    margin-bottom: 6px;
+}
+
+.feature-card p {
+    font-size: 13px;
+    color: #777;
+}
+
+
+/* =========================================
+   ABOUT
+========================================= */
+
+.about {
+    padding: 110px 0;
+    background: #fffaf8;
+}
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 90px;
+    align-items: center;
+}
+
+.about-image {
+    position: relative;
+    min-height: 580px;
+}
+
+.about-image-main {
+    position: absolute;
+    inset: 0 50px 40px 0;
+    border-radius: 5px;
+    background-image: url("https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?auto=format&fit=crop&w=1000&q=85");
+    background-size: cover;
+    background-position: center;
+}
+
+.experience-box {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    width: 180px;
+    padding: 28px;
+    background: #302527;
+    color: white;
+    display: flex;
+    flex-direction: column;
+}
+
+.experience-box strong {
+    font-family: "DM Serif Display", serif;
+    font-size: 55px;
+    line-height: 1;
+    color: #e8b4b8;
+}
+
+.experience-box span {
+    font-size: 13px;
+    margin-top: 8px;
+}
+
+.section-label {
+    color: #bd7f86;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.about-content h2,
+.section-heading h2,
+.cta h2 {
+    font-family: "DM Serif Display", serif;
+    font-size: clamp(42px, 5vw, 65px);
+    font-weight: 400;
+    line-height: 1.1;
+    margin-bottom: 25px;
+}
+
+.about-content h2 span,
+.section-heading h2 span,
+.cta h2 span {
+    color: #bd7f86;
+}
+
+.about-content p {
+    color: #6e6666;
+    font-size: 15px;
+    margin-bottom: 15px;
+}
+
+.about-points {
+    margin: 25px 0;
+}
+
+.about-points div {
+    margin-bottom: 10px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.dark-button {
+    background: #302527;
+    color: white;
+}
+
+.dark-button:hover {
+    background: #bd7f86;
+    transform: translateY(-3px);
+}
+
+
+/* =========================================
+   SERVICES
+========================================= */
+
+.services {
+    padding: 110px 0;
+    background: #f5e9e7;
+}
+
+.section-heading {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 55px;
+}
+
+.section-heading p:last-child {
+    color: #746c6c;
+    font-size: 15px;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.service-card {
+    position: relative;
+    background: white;
+    padding: 40px 30px;
+    min-height: 310px;
+    overflow: hidden;
+    transition: 0.35s ease;
+    border-radius: 4px;
+}
+
+.service-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 45px rgba(75, 45, 50, 0.12);
+}
+
+.service-number {
+    position: absolute;
+    top: 20px;
+    right: 25px;
+    color: #eadbd9;
+    font-family: "DM Serif Display", serif;
+    font-size: 45px;
+}
+
+.service-icon {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.service-card h3 {
+    font-family: "DM Serif Display", serif;
+    font-size: 29px;
+    font-weight: 400;
+    margin-bottom: 10px;
+}
+
+.service-card p {
+    color: #777;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.service-card a {
+    color: #a86770;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+/* =========================================
+   GALLERY
+========================================= */
+
+.gallery {
+    padding: 110px 0;
+    background: #fffaf8;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-auto-rows: 280px;
+    gap: 18px;
+}
+
+.gallery-item {
+    position: relative;
+    overflow: hidden;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.gallery-large {
+    grid-row: span 2;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.6s ease;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.08);
+}
+
+.gallery-overlay {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 25px;
+    color: white;
+    background: linear-gradient(transparent 35%,
+            rgba(25, 18, 19, 0.8));
+    opacity: 0;
+    transition: 0.4s ease;
+}
+
+.gallery-item:hover .gallery-overlay {
+    opacity: 1;
+}
+
+.gallery-overlay span {
+    color: #e8b4b8;
+    font-size: 11px;
+    letter-spacing: 2px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.gallery-overlay h3 {
+    font-family: "DM Serif Display", serif;
+    font-size: 27px;
+    font-weight: 400;
+}
+
+/* =========================================
+   PRICING
+========================================= */
+
+.pricing {
+    padding: 110px 0;
+    background: #fffaf8;
+}
+
+.pricing-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.price-card {
+    position: relative;
+    background: white;
+    padding: 40px 30px;
+    border: 1px solid #eee2df;
+    text-align: center;
+    transition: 0.35s ease;
+}
+
+.price-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 45px rgba(75, 45, 50, 0.12);
+}
+
+.price-card.featured {
+    border: 2px solid #bd7f86;
+    transform: translateY(-10px);
+}
+
+.price-card.featured:hover {
+    transform: translateY(-15px);
+}
+
+.popular-badge {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: #bd7f86;
+    color: white;
+    padding: 7px 18px;
+    border-radius: 30px;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    white-space: nowrap;
+}
+
+.price-icon {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.price-card h3 {
+    font-family: "DM Serif Display", serif;
+    font-size: 28px;
+    font-weight: 400;
+    margin-bottom: 10px;
+}
+
+.price-description {
+    color: #777;
+    font-size: 13px;
+    min-height: 45px;
+}
+
+.price {
+    margin-top: 20px;
+    font-family: "DM Serif Display", serif;
+    font-size: 42px;
+    color: #302527;
+}
+
+.price span {
+    font-family: "Poppins", sans-serif;
+    font-size: 20px;
+    vertical-align: top;
+}
+
+.price-duration {
+    color: #999;
+    font-size: 11px;
+    margin-bottom: 20px;
+}
+
+.price-card ul {
+    list-style: none;
+    text-align: left;
+    border-top: 1px solid #eee2df;
+    padding-top: 20px;
+    margin-bottom: 25px;
+}
+
+.price-card li {
+    color: #666;
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+
+.price-button {
+    display: block;
+    background: #302527;
+    color: white;
+    padding: 13px 20px;
+    border-radius: 30px;
+    font-size: 13px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.price-button:hover {
+    background: #bd7f86;
+}
+
+/* =========================================
+   TEAM
+========================================= */
+
+.team {
+    padding: 110px 0;
+    background: #f5e9e7;
+}
+
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.team-card {
+    background: white;
+    overflow: hidden;
+    transition: 0.35s ease;
+}
+
+.team-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(75, 45, 50, 0.12);
+}
+
+.team-image {
+    position: relative;
+    height: 360px;
+    overflow: hidden;
+}
+
+.team-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.5s ease;
+}
+
+.team-card:hover .team-image img {
+    transform: scale(1.06);
+}
+
+.team-socials {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    padding: 15px;
+    background: rgba(33, 25, 27, 0.85);
+    transform: translateY(100%);
+    transition: 0.35s ease;
+}
+
+.team-card:hover .team-socials {
+    transform: translateY(0);
+}
+
+.team-socials a {
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    color: white;
+    padding: 6px 10px;
+    border-radius: 20px;
+    font-size: 10px;
+    transition: 0.3s ease;
+}
+
+.team-socials a:hover {
+    background: #e8b4b8;
+    color: #302527;
+    border-color: #e8b4b8;
+}
+
+.team-info {
+    text-align: center;
+    padding: 20px;
+}
+
+.team-info h3 {
+    font-family: "DM Serif Display", serif;
+    font-size: 24px;
+    font-weight: 400;
+    margin-bottom: 5px;
+}
+
+.team-info p {
+    color: #bd7f86;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+/* =========================================
+   REVIEWS
+========================================= */
+
+.reviews {
+    padding: 110px 0;
+    background: #fffaf8;
+}
+
+.reviews-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.review-card {
+    background: white;
+    border: 1px solid #eee2df;
+    padding: 35px 30px;
+    transition: 0.35s ease;
+}
+
+.review-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(75, 45, 50, 0.1);
+}
+
+.featured-review {
+    background: #302527;
+    color: white;
+    border-color: #302527;
+}
+
+.stars,
+.rating-stars {
+    color: #bd7f86;
+    font-size: 17px;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.review-text {
+    color: #6f6868;
+    font-size: 14px;
+    line-height: 1.9;
+    margin-bottom: 30px;
+}
+
+.featured-review .review-text {
+    color: #ded3d3;
+}
+
+.review-author {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    border-top: 1px solid #eee2df;
+    padding-top: 20px;
+}
+
+.featured-review .review-author {
+    border-top-color: rgba(255, 255, 255, 0.12);
+}
+
+.review-avatar {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #e8b4b8;
+    color: #302527;
+    font-family: "DM Serif Display", serif;
+    font-size: 20px;
+}
+
+.review-author h3 {
+    font-size: 14px;
+    margin-bottom: 2px;
+}
+
+.review-author span {
+    color: #999;
+    font-size: 11px;
+}
+
+.featured-review .review-author span {
+    color: #b9aeae;
+}
+
+.review-rating {
+    margin: 55px auto 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    text-align: left;
+}
+
+.review-rating strong {
+    font-family: "DM Serif Display", serif;
+    font-size: 55px;
+    font-weight: 400;
+    color: #302527;
+}
+
+.review-rating p {
+    color: #888;
+    font-size: 12px;
+}
+
+.review-rating .rating-stars {
+    margin: 0 0 3px;
+}
+
+/* =========================================
+   BOOKING
+========================================= */
+
+.booking {
+    padding: 110px 0;
+    background: #f5e9e7;
+}
+
+.booking-grid {
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: 80px;
+    align-items: center;
+}
+
+.booking-content h2 {
+    font-family: "DM Serif Display", serif;
+    font-size: clamp(45px, 5vw, 65px);
+    line-height: 1.1;
+    font-weight: 400;
+    margin-bottom: 25px;
+}
+
+.booking-content h2 span {
+    color: #bd7f86;
+    display: block;
+}
+
+.booking-content>p {
+    color: #746c6c;
+    font-size: 15px;
+    margin-bottom: 35px;
+}
+
+.booking-details {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+.booking-detail {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.booking-detail-icon {
+    width: 50px;
+    height: 50px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: white;
+    border-radius: 50%;
+    font-size: 22px;
+}
+
+.booking-detail h3 {
+    font-size: 14px;
+    margin-bottom: 2px;
+}
+
+.booking-detail p {
+    color: #777;
+    font-size: 12px;
+}
+
+
+/* BOOKING FORM */
+
+.booking-form-wrapper {
+    background: white;
+    padding: 40px;
+    box-shadow: 0 20px 50px rgba(75, 45, 50, 0.1);
+}
+
+.form-title {
+    margin-bottom: 25px;
+}
+
+.form-title h3 {
+    font-family: "DM Serif Display", serif;
+    font-size: 32px;
+    font-weight: 400;
+    margin-bottom: 5px;
+}
+
+.form-title p {
+    color: #888;
+    font-size: 12px;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 7px;
+    color: #4c4444;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    border: 1px solid #e5d8d5;
+    background: #fffaf8;
+    padding: 13px 14px;
+    border-radius: 3px;
+    outline: none;
+    font-family: "Poppins", sans-serif;
+    font-size: 12px;
+    color: #302527;
+    transition: 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #bd7f86;
+    background: white;
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.booking-button {
+    width: 100%;
+    border: none;
+    background: #302527;
+    color: white;
+    padding: 15px;
+    border-radius: 30px;
+    cursor: pointer;
+    font-family: "Poppins", sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.booking-button:hover {
+    background: #bd7f86;
+}
+
+.booking-message {
+    text-align: center;
+    margin-top: 15px;
+    color: #bd7f86;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* =========================================
+   FAQ
+========================================= */
+
+.faq {
+    padding: 110px 0;
+    background: #f5e9e7;
+}
+
+.faq-container {
+    max-width: 850px;
+    margin: auto;
+}
+
+.faq-item {
+    background: white;
+    border-bottom: 1px solid #eee2df;
+}
+
+.faq-question {
+    width: 100%;
+    border: none;
+    background: white;
+    padding: 23px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: left;
+    cursor: pointer;
+    color: #302527;
+    font-family: "Poppins", sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.faq-icon {
+    width: 30px;
+    height: 30px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f5e9e7;
+    color: #bd7f86;
+    border-radius: 50%;
+    font-size: 20px;
+    font-weight: 400;
+    transition: 0.3s ease;
+}
+
+.faq-answer {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.4s ease;
+}
+
+.faq-item.active .faq-answer {
+    max-height: 500px;
+}
+
+.faq-answer p {
+    padding: 0 25px 22px;
+    color: #777;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.faq-item.active .faq-answer {
+    max-height: 500px;
+}
+
+.faq-item.active .faq-icon {
+    transform: rotate(45deg);
+    background: #bd7f86;
+    color: white;
+}
+
+/* =========================================
+   SPECIAL OFFER
+========================================= */
+
+.special-offer {
+    padding: 90px 0;
+    background: #fffaf8;
+}
+
+.offer-box {
+    position: relative;
+    min-height: 430px;
+    overflow: hidden;
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    align-items: center;
+    background:
+        linear-gradient(110deg,
+            #302527,
+            #4a3538);
+    padding: 70px;
+    color: white;
+}
+
+.offer-content {
+    position: relative;
+    z-index: 2;
+    max-width: 600px;
+}
+
+.offer-label {
+    color: #e8b4b8;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.offer-content h2 {
+    font-family: "DM Serif Display", serif;
+    font-size: clamp(45px, 5vw, 70px);
+    font-weight: 400;
+    line-height: 1.05;
+    margin-bottom: 20px;
+}
+
+.offer-content h2 span {
+    color: #e8b4b8;
+    display: block;
+}
+
+.offer-content>p {
+    color: #d8cccc;
+    max-width: 520px;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.offer-details {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.offer-detail {
+    display: flex;
+    flex-direction: column;
+    line-height: 1;
+}
+
+.offer-detail strong {
+    font-family: "DM Serif Display", serif;
+    font-size: 45px;
+    color: #e8b4b8;
+}
+
+.offer-detail span {
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: #ddd;
+}
+
+.offer-line {
+    width: 1px;
+    height: 50px;
+    background: rgba(255, 255, 255, 0.25);
+}
+
+.offer-details p {
+    font-size: 13px;
+    margin-bottom: 3px;
+}
+
+.offer-details small {
+    color: #aaa;
+    font-size: 10px;
+}
+
+.offer-button {
+    display: inline-block;
+    background: #e8b4b8;
+    color: #302527;
+    padding: 14px 27px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: 700;
+    transition: 0.3s ease;
+}
+
+.offer-button:hover {
+    background: white;
+    transform: translateY(-3px);
+}
+
+
+/* OFFER DECORATION */
+
+.offer-decoration {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.offer-circle {
+    width: 280px;
+    height: 280px;
+    border: 1px solid rgba(232, 180, 184, 0.6);
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    transform: rotate(-8deg);
+}
+
+.offer-circle::before {
+    content: "";
+    position: absolute;
+    width: 225px;
+    height: 225px;
+    border: 1px solid rgba(232, 180, 184, 0.3);
+    border-radius: 50%;
+}
+
+.offer-circle span {
+    font-size: 10px;
+    letter-spacing: 5px;
+    color: #d9cccc;
+}
+
+.offer-circle strong {
+    font-family: "DM Serif Display", serif;
+    font-size: 50px;
+    font-weight: 400;
+    color: #e8b4b8;
+    line-height: 1;
+}
+
+.offer-circle small {
+    font-size: 9px;
+    letter-spacing: 3px;
+    color: #aaa;
+}
+
+/* =========================================
+   INSTAGRAM
+========================================= */
+
+.instagram-section {
+    padding: 100px 0;
+    background: #fffaf8;
+}
+
+.instagram-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 35px;
+}
+
+.instagram-heading h2 {
+    font-family: "DM Serif Display", serif;
+    font-size: 48px;
+    font-weight: 400;
+    line-height: 1;
+}
+
+.instagram-heading h2 span {
+    color: #bd7f86;
+}
+
+.instagram-link {
+    color: #302527;
+    font-size: 12px;
+    font-weight: 600;
+    border-bottom: 1px solid #bd7f86;
+    padding-bottom: 5px;
+    transition: 0.3s ease;
+}
+
+.instagram-link:hover {
+    color: #bd7f86;
+}
+
+.instagram-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+.instagram-item {
+    position: relative;
+    height: 300px;
+    overflow: hidden;
+    display: block;
+}
+
+.instagram-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.5s ease;
+}
+
+.instagram-item:hover img {
+    transform: scale(1.08);
+}
+
+.instagram-overlay {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(48, 37, 39, 0.55);
+    opacity: 0;
+    transition: 0.3s ease;
+}
+
+.instagram-item:hover .instagram-overlay {
+    opacity: 1;
+}
+
+.instagram-overlay span {
+    color: white;
+    font-size: 35px;
+}
+
+/* =========================================
+   CALL TO ACTION
+========================================= */
+
+.cta {
+    padding: 110px 0;
+    background-image:
+        linear-gradient(rgba(39, 28, 30, 0.88),
+            rgba(39, 28, 30, 0.88)),
+        url("https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=2000&q=85");
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    color: white;
+}
+
+.cta-content {
+    max-width: 800px;
+}
+
+.cta h2 {
+    margin-bottom: 30px;
+}
+
+/* =========================================
+   CONTACT
+========================================= */
+
+.contact-section {
+    padding: 110px 0;
+    background: white;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: 50px;
+    align-items: stretch;
+}
+
+.contact-info {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+    padding: 22px;
+    background: #fffaf8;
+    border: 1px solid #eee2df;
+    transition: 0.3s ease;
+}
+
+.contact-card:hover {
+    transform: translateX(5px);
+    border-color: #e8b4b8;
+}
+
+.contact-icon {
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f5e9e7;
+    border-radius: 50%;
+    font-size: 20px;
+}
+
+.contact-card h3 {
+    font-family: "DM Serif Display", serif;
+    font-size: 21px;
+    font-weight: 400;
+    margin-bottom: 4px;
+}
+
+.contact-card p {
+    color: #777;
+    font-size: 12px;
+    margin-bottom: 3px;
+}
+
+.contact-card a {
+    color: #bd7f86;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+
+/* MAP */
+
+.map-container {
+    min-height: 500px;
+    background:
+        linear-gradient(rgba(48, 37, 39, 0.88),
+            rgba(48, 37, 39, 0.88)),
+        url("https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=1200&q=85");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 30px;
+}
+
+.map-placeholder {
+    text-align: center;
+    color: white;
+    max-width: 400px;
+}
+
+.map-pin {
+    font-size: 50px;
+    margin-bottom: 15px;
+}
+
+.map-placeholder h3 {
+    font-family: "DM Serif Display", serif;
+    font-size: 32px;
+    font-weight: 400;
+    margin-bottom: 5px;
+}
+
+.map-placeholder p {
+    color: #d9cccc;
+    font-size: 13px;
+    margin-bottom: 25px;
+}
+
+.map-button {
+    display: inline-block;
+    background: #e8b4b8;
+    color: #302527;
+    padding: 12px 22px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.map-button:hover {
+    background: white;
+}
+
+/* =========================================
+   FOOTER
+========================================= */
+
+.footer {
+    background: #21191b;
+    color: white;
+    padding-top: 75px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1.4fr;
+    gap: 50px;
+    padding-bottom: 60px;
+}
+
+.footer .logo {
+    display: inline-block;
+    margin-bottom: 20px;
+}
+
+.footer-about p {
+    max-width: 330px;
+    color: #b9aeae;
+    font-size: 14px;
+}
+
+.footer-column {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.footer-column h3 {
+    font-family: "DM Serif Display", serif;
+    font-size: 22px;
+    font-weight: 400;
+    margin-bottom: 10px;
+}
+
+.footer-column a,
+.footer-column p {
+    color: #b9aeae;
+    font-size: 13px;
+    transition: 0.3s ease;
+}
+
+.footer-column a:hover {
+    color: #e8b4b8;
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    padding: 22px;
+    text-align: center;
+    color: #958989;
+    font-size: 12px;
+}
+
+/* =========================================
+   WHATSAPP BUTTON
+========================================= */
+
+.whatsapp-button {
+    position: fixed;
+    right: 25px;
+    bottom: 25px;
+    z-index: 9999;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: #25d366;
+    color: white;
+    padding: 12px 18px 12px 12px;
+    border-radius: 40px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.18);
+    font-size: 12px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.whatsapp-button:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+}
+
+.whatsapp-icon {
+    width: 38px;
+    height: 38px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: white;
+    color: #25d366;
+    border-radius: 50%;
+    font-size: 19px;
+}
+
+.whatsapp-text {
+    white-space: nowrap;
+}
+
+/* =========================================
+   PROFESSIONAL FOOTER
+========================================= */
+
+.footer {
+    background: #21191b;
+    color: white;
+    padding: 80px 0 25px;
+}
+
+.footer-main {
+    display: grid;
+    grid-template-columns: 1.5fr 0.8fr 0.8fr 1fr;
+    gap: 50px;
+    padding-bottom: 55px;
+}
+
+.footer-brand {
+    max-width: 320px;
+}
+
+.footer-logo {
+    display: inline-flex;
+    flex-direction: column;
+    color: white;
+    font-family: "DM Serif Display", serif;
+    font-size: 32px;
+    letter-spacing: 2px;
+    line-height: 0.9;
+    margin-bottom: 20px;
+}
+
+.footer-logo span {
+    font-family: "Poppins", sans-serif;
+    color: #e8b4b8;
+    font-size: 8px;
+    letter-spacing: 4px;
+    margin-top: 8px;
+}
+
+.footer-brand>p {
+    color: #aaa0a0;
+    font-size: 12px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.footer-book-button {
+    display: inline-block;
+    background: #e8b4b8;
+    color: #302527;
+    padding: 12px 20px;
+    border-radius: 30px;
+    font-size: 11px;
+    font-weight: 700;
+    transition: 0.3s ease;
+}
+
+.footer-book-button:hover {
+    background: white;
+}
+
+.footer-column h3 {
+    color: white;
+    font-family: "DM Serif Display", serif;
+    font-size: 20px;
+    font-weight: 400;
+    margin-bottom: 20px;
+}
+
+.footer-column ul {
+    list-style: none;
+}
+
+.footer-column li {
+    margin-bottom: 11px;
+}
+
+.footer-column li a {
+    color: #aaa0a0;
+    font-size: 11px;
+    transition: 0.3s ease;
+}
+
+.footer-column li a:hover {
+    color: #e8b4b8;
+    padding-left: 4px;
+}
+
+.footer-contact p {
+    color: #aaa0a0;
+    font-size: 11px;
+    margin-bottom: 12px;
+    line-height: 1.6;
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    padding-top: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.footer-bottom>p {
+    color: #777;
+    font-size: 10px;
+}
+
+.footer-socials {
+    display: flex;
+    gap: 18px;
+}
+
+.footer-socials a {
+    color: #aaa0a0;
+    font-size: 10px;
+    transition: 0.3s ease;
+}
+
+.footer-socials a:hover {
+    color: #e8b4b8;
+}
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 900px) {
+
+    .navbar,
+    .nav-button {
+        display: none;
+    }
+
+    .menu-button {
+        display: block;
+    }
+
+    .navbar.active {
+        display: flex;
+        position: absolute;
+        top: 70px;
+        left: 5%;
+        width: 90%;
+        max-height: 75vh;
+        overflow-y: auto;
+        flex-direction: column;
+        align-items: center;
+        gap: 0;
+        padding: 15px 20px;
+        background: #21191b;
+        border-radius: 12px;
+        box-shadow: 0 15px 35px rgba(0, 0, 0, 0.25);
+    }
+
+    .navbar.active a {
+        width: 100%;
+        padding: 13px;
+        text-align: center;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .navbar.active a:last-child {
+        border-bottom: none;
+    }
+
+    .features-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .about-grid {
+        grid-template-columns: 1fr;
+        gap: 50px;
+    }
+
+    .booking-grid {
+        grid-template-columns: 1fr;
+        gap: 50px;
+    }
+
+    .offer-box {
+        grid-template-columns: 1fr;
+        padding: 55px 40px;
+    }
+
+    .offer-decoration {
+        display: none;
+    }
+
+    .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .reviews-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .team-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer-main {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 40px;
+    }
+
+    .instagram-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .instagram-item {
+        height: 280px;
+    }
+
+    .pricing-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .price-card.featured {
+        transform: none;
+    }
+
+    .price-card.featured:hover {
+        transform: translateY(-8px);
+    }
+
+    .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .header {
+        padding: 18px 0;
+    }
+
+    .logo {
+        font-size: 27px;
+    }
+
+    .hero {
+        min-height: 720px;
+    }
+
+    .hero-content {
+        padding-top: 100px;
+    }
+
+    .hero h1 {
+        font-size: 48px;
+    }
+
+    .hero-text {
+        font-size: 14px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: stretch;
+        max-width: 320px;
+    }
+
+    .hero-buttons a {
+        text-align: center;
+    }
+
+    .features-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about {
+        padding: 75px 0;
+    }
+
+    .booking {
+        padding: 75px 0;
+    }
+
+    .special-offer {
+        padding: 70px 0;
+    }
+
+    .offer-box {
+        padding: 45px 25px;
+    }
+
+    .offer-content h2 {
+        font-size: 45px;
+    }
+
+    .offer-details {
+        align-items: flex-start;
+    }
+
+    .contact-section {
+        padding: 75px 0;
+    }
+
+    .map-container {
+        min-height: 400px;
+    }
+
+    .booking-form-wrapper {
+        padding: 25px 20px;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .about-image {
+        min-height: 450px;
+    }
+
+    .about-image-main {
+        inset: 0 30px 30px 0;
+    }
+
+    .experience-box {
+        width: 150px;
+        padding: 20px;
+    }
+
+    .experience-box strong {
+        font-size: 42px;
+    }
+
+    .services {
+        padding: 75px 0;
+    }
+
+    .services-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .reviews-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .review-rating {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .team-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .footer {
+        padding: 65px 0 20px;
+    }
+
+    .footer-main {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .footer-brand {
+        max-width: 100%;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .footer-socials {
+        gap: 14px;
+    }
+
+    .instagram-heading {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+    }
+
+    .instagram-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 6px;
+    }
+
+    .instagram-item {
+        height: 180px;
+    }
+
+    .instagram-heading h2 {
+        font-size: 42px;
+    }
+
+    .team-image {
+        height: 400px;
+    }
+
+    .pricing-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .price-card.featured {
+        transform: none;
+    }
+
+    .gallery-grid {
+        grid-template-columns: 1fr;
+        grid-auto-rows: 280px;
+    }
+
+    .gallery-large {
+        grid-row: span 1;
+    }
+
+    .gallery-overlay {
+        opacity: 1;
+    }
+
+    .cta {
+        padding: 80px 0;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+}
+
+.whatsapp-button {
+    right: 15px;
+    bottom: 15px;
+    padding: 10px;
+}
+
+.whatsapp-text {
+    display: none;
+}
+
+.whatsapp-icon {
+    width: 42px;
+    height: 42px;
+}
+
+/* =========================================
+   BOOKING MESSAGE
+========================================= */
+
+.booking-message {
+    display: none;
+    margin-top: 18px;
+    padding: 14px 18px;
+    background: #f5e9e7;
+    border-left: 3px solid #bd7f86;
+    color: #302527;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.booking-message.show {
+    display: block;
+}
